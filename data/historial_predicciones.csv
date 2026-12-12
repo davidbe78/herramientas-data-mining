@@ -1,3 +1,4 @@
 fecha_prediccion,hora_objetivo,modelo_codigo,modelo_nombre,tipo_valor_extra,pred_llueve,valor_extra,mm_real,llovio_real,acerto
 2026-12-11 20:59,2026-12-11T21:00,RF,Random Forest (Orange .pkl),prob_pct,Si,52.2,0.0,No,0
-2026-12-11 21:21,2026-12-11T22:00,RF,Random Forest (Orange .pkl),prob_pct,No,35.0,,,
+2026-12-11 21:21,2026-12-11T22:00,RF,Random Forest (Orange .pkl),prob_pct,No,35.0,0.0,No,1
+2026-12-12 11:49,2026-12-12T12:00,RF,Random Forest (Orange .pkl),prob_pct,Si,94.0,,,
