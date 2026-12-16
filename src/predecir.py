@@ -75,7 +75,7 @@ url = 'https://api.open-meteo.com/v1/forecast'
 params = {
     'latitude': LAT, 'longitude': LON,
     'hourly': 'temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m',
-    'past_days': 1, 'forecast_days': 2, 'timezone': 'America/Guayaquil'
+    'past_days': 1, 'forecast_days': 1, 'timezone': 'America/Guayaquil'
 }
 df_api = pd.DataFrame(requests.get(url, params=params, timeout=20).json()['hourly'])
 df_api['time_dt'] = pd.to_datetime(df_api['time'])
