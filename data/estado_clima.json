@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2026-12-19 14:47",
+  "actualizado_ecuador": "2026-12-19 17:58",
   "sector": "Chillogallo",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
@@ -12,36 +12,12 @@
     "vp": 7
   },
   "resumen_vivo": {
-    "horas_verificadas": 17,
-    "aciertos": 12,
+    "horas_verificadas": 18,
+    "aciertos": 13,
     "fallos": 5,
-    "efectividad_viva_pct": 70.6
+    "efectividad_viva_pct": 72.2
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-19T15:00",
-      "temperature_2m": 16.1,
-      "relative_humidity_2m": 81,
-      "wind_speed_10m": 2.7,
-      "pred_llueve": "Si",
-      "valor_extra": 85.7
-    },
-    {
-      "time": "2026-12-19T16:00",
-      "temperature_2m": 14.8,
-      "relative_humidity_2m": 91,
-      "wind_speed_10m": 3.8,
-      "pred_llueve": "Si",
-      "valor_extra": 85.7
-    },
-    {
-      "time": "2026-12-19T17:00",
-      "temperature_2m": 14.2,
-      "relative_humidity_2m": 91,
-      "wind_speed_10m": 3.4,
-      "pred_llueve": "Si",
-      "valor_extra": 85.7
-    },
     {
       "time": "2026-12-19T18:00",
       "temperature_2m": 13.5,
@@ -65,6 +41,30 @@
       "wind_speed_10m": 2.8,
       "pred_llueve": "Si",
       "valor_extra": 85.7
+    },
+    {
+      "time": "2026-12-19T21:00",
+      "temperature_2m": 12.1,
+      "relative_humidity_2m": 96,
+      "wind_speed_10m": 2.3,
+      "pred_llueve": "Si",
+      "valor_extra": 57.1
+    },
+    {
+      "time": "2026-12-19T22:00",
+      "temperature_2m": 12.1,
+      "relative_humidity_2m": 95,
+      "wind_speed_10m": 3.2,
+      "pred_llueve": "Si",
+      "valor_extra": 57.1
+    },
+    {
+      "time": "2026-12-19T23:00",
+      "temperature_2m": 12.0,
+      "relative_humidity_2m": 91,
+      "wind_speed_10m": 2.0,
+      "pred_llueve": "No",
+      "valor_extra": 28.6
     }
   ]
 }
